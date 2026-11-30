@@ -67,6 +67,23 @@ Manhattan listings generally command the highest prices among the five boroughs.
 
 ---
 
+## Project Deliverables
+
+- R Analysis Script
+- Technical Report (PDF)
+- PowerPoint Presentation
+
+---
+
+## Project Files
+
+- Dataset: `AB_NYC_2019.csv`
+- Analysis Code: `nyc_airbnb_price_analysis.R`
+- Technical Report: `nyc_airbnb_price_analysis_report.pdf`
+- Presentation: `nyc_airbnb_price_analysis_presentation.pptx`
+
+---
+
 ## Tools Used
 
 - R
@@ -82,7 +99,7 @@ Manhattan listings generally command the highest prices among the five boroughs.
 - Data Cleaning
 - Missing Value Investigation
 - Outlier Detection
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Statistical Modeling
 - Multiple Linear Regression
 - Model Diagnostics
@@ -102,6 +119,9 @@ Manhattan listings generally command the highest prices among the five boroughs.
 - **reports/**
   - nyc_airbnb_price_analysis_report.pdf
 
+- **presentation/**
+  - nyc_airbnb_price_analysis_presentation.pptx
+
 - **images/**
   - price_histogram.png
   - room_type_boxplot.png
@@ -115,16 +135,13 @@ The original regression model explained approximately 11.2% of the variation in 
 
 After evaluating regression assumptions and applying a log transformation to the response variable, the final model explained approximately 49.8% of the variation in listing prices.
 
-The analysis identified roomtant predictors of Airbnb prices.
+The analysis identified room type, neighborhood group, minimum nights, number of reviews, and annual availability as important predictors of Airbnb prices.
 
 ---
 
 ## Future Enhancements
 
-Potential improvements for future versions of this project include:
-
-- Incorporating neighborhood-level variables
-- Including property amenities and bedroom counts
+Potential improvements for future versions of this projectroom counts
 - Exploring machine learning models
 - Investigating interaction effects between predictors
 - Comparing predictive performance across modeling approaches
