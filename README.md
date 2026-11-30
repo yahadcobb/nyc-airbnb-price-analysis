@@ -69,18 +69,19 @@ Manhattan listings generally command the highest prices among the five boroughs.
 
 ## Project Deliverables
 
-- R Analysis Script
+- Interactive Analysis in R
 - Technical Report (PDF)
-- PowerPoint Presentation
+- Executive Presentation (PowerPoint)
+- Supporting Visualizations
 
 ---
 
 ## Project Files
 
-- Dataset: `AB_NYC_2019.csv`
-- Analysis Code: `nyc_airbnb_price_analysis.R`
-- Technical Report: `nyc_airbnb_price_analysis_report.pdf`
-- Presentation: `nyc_airbnb_price_analysis_presentation.pptx`
+- Dataset: [AB_NYC_2019.csv](data/AB_NYC_2019.csv)
+- Analysis Code: [nyc_airbnb_price_analysis.R](code/nyc_airbnb_price_analysis.R)
+- Technical Report: [nyc_airbnb_price_analysis_report.pdf](reports/nyc_airbnb_price_analysis_report.pdf)
+- Presentation: [nyc_airbnb_price_analysis_presentation.pptx](presentation/nyc_airbnb_price_analysis_presentation.pptx)
 
 ---
 
